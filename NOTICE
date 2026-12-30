@@ -1,0 +1,17 @@
+Constant 33a (Binary Ihara Constant A(2)) Degree-10 PBW Lower Bound Certificate
+Copyright 2026 Theo Coleman / BespokeWorks AI Ltd
+
+Licensed under the Apache License, Version 2.0.
+
+This work builds upon the Lean 4 formalization of the binary Ihara bound by
+Brian Yu (spiderduckpig), https://github.com/spiderduckpig/binary-ihara
+(commit 7e4ddc8ab6fab79b7819471c993e946e16a5ea4d, Apache-2.0), which itself
+incorporates upstream work and notices from:
+  - Eric Naslund, "A lower exponent of 1.0418235 for planar unit distances"
+    (https://github.com/enaslund/unit-distance-bound-0.0427)
+  - Naganori Yamaguchi, SawinTotallyRealTowers (Apache-2.0,
+    https://github.com/n-yamaguchi-0729/SawinTotallyRealTowers)
+
+This work also builds on the degree-8 PBW frame extensions of Nakul
+Tiruviluamala ([Tir2026-33a-v2],
+https://github.com/theslyprofessor/opt-certs-2026-12, commit 0591637).
